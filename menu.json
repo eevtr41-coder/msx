@@ -1,21 +1,13 @@
 {
+  "type": "pages",
   "headline": "TECTV",
-  "menu": [
+  "items": [
     {
-      "label": "Luma Play",
-      "icon": "live-tv",
-      "data": {
-        "type": "pages",
-        "items": [
-          {
-            "type": "default",
-            "layout": "0,0,12,6",
-            "title": "Acessar Luma Play",
-            "icon": "play-arrow",
-            "action": "link:https://live.4lum4.top/"
-          }
-        ]
-      }
+      "type": "default",
+      "layout": "0,0,4,3",
+      "title": "Luma Play",
+      "icon": "play-arrow",
+      "action": "link:https://live.4lum4.top/"
     }
   ]
 }
