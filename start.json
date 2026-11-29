@@ -1,5 +1,5 @@
 {
   "name": "TECTV",
   "version": "1.0.0",
-  "parameter": "menu:{PREFIX}{SERVER}/msx/menu.json"
+  "parameter": "menu:https://eevtr41-coder.github.io/msx/menu.json"
 }
